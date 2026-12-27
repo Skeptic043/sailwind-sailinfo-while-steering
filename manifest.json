@@ -1,0 +1,7 @@
+{
+  "name": "SailInfoWhileSteering",
+  "version_number": "0.1.1",
+  "website_url": "https://github.com/Skeptic043/sailwind-sailinfo-while-steering",
+  "description": "Keep SailInfo in view while you steer, even when you're looking away from the wheel or tiller.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305", "Pr0SkyNesis-SailInfo-1.2.1"]
+}
